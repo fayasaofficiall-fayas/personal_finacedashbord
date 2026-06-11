@@ -1,0 +1,1468 @@
+.home-main-container {
+    background-color: rgb(255, 255, 255);
+    min-height: 100vh;
+}
+
+.first-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.amount-tracker {
+    display: flex;
+    gap: 10px;
+    padding: 20px;
+    margin-bottom: 40px;
+}
+
+.income {
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+    padding: 20px 20px 10px 20px;
+    border-radius: 18px;
+    color: rgb(214, 213, 213);
+    background-color: rgb(13, 13, 13);
+    width: 450px;
+    box-shadow: 1px 2px 2px 0px gray;
+}
+
+.expense {
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+    padding: 20px 20px 10px 20px;
+    border-radius: 18px;
+    color: rgb(214, 213, 213);
+    background: rgb(129 129 129 / 95%);
+    width: 450px;
+    box-shadow: 1px 2px 1px 0px rgb(79, 79, 79);
+}
+
+.balance {
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+    padding: 20px 20px 10px 20px;
+    border-radius: 18px;
+    color: rgb(230, 230, 230);
+    background: rgba(238, 237, 237, 0.948);
+    width: 450px;
+    box-shadow: 1px 2px 2px 0px gray;
+}
+
+.p1 {
+    font-size: 24px;
+    font-weight: 600;
+    font-family: sans-serif;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: black;
+    justify-content: space-between;
+}
+
+.p2 {
+    font-size: 24px;
+    font-weight: 600;
+    font-family: sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    color: rgb(206, 206, 206);
+}
+
+.ti {
+    font-family: sans-serif;
+    display: flex;
+    align-items: center;
+    color: #05ac75b2;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.ti1 {
+    display: flex;
+    align-items: center;
+    font-family: sans-serif;
+    color: #109569;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.icon-landmark {
+    width: 28px;
+    height: 28px;
+    background-color: #10953edf;
+    padding: 4px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px;
+    color: #ffffffa9;
+}
+
+.icon-trendingDown {
+    width: 28px;
+    height: 28px;
+    background-color: #ff5050b4;
+    padding: 4px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px;
+    color: hsl(0, 97%, 44%);
+}
+
+.icon-TrendingUp {
+    width: 28px;
+    height: 28px;
+    background-color: #10953edf;
+    padding: 4px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px;
+    color: #036b18;
+}
+
+.indinRupee-icon {
+    width: 18px;
+    height: 18px;
+}
+
+
+.input-out-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 40px;
+    gap: 18px;
+}
+
+.input-box {
+    width: 100%;
+    height: 45px;
+    border: 1.5px solid #111;
+    border-radius: 20px;
+    padding: 12px;
+    font-size: 12.5px;
+    outline: none;
+    background: #fff;
+}
+
+/* \\\\ error input kodukkan */
+.failed {
+    background: #ffe5e5;
+    color: #e53935;
+}
+
+.label {
+    position: absolute;
+    top: -10px;
+    left: 20px;
+    background: #fff;
+    padding: 0 8px;
+    font-size: 12px;
+    font-weight: 700;
+    color: #111;
+}
+
+
+.input-group {
+    position: relative;
+    width: 225px;
+}
+
+
+.input-box:placeholder {
+    color: #111;
+    font-size: 10px;
+}
+
+.sumibt-button {
+    background: #c71227;
+    background: radial-gradient(circle, rgba(199, 18, 39, 1) 0%, rgba(150, 3, 20, 1) 100%);
+    border-radius: 25px;
+    padding: 10px 15px;
+    font-weight: 600;
+    border: .5px solid gray;
+    color: white;
+    width: 150px;
+    height: 50px;
+    box-shadow: -5px 4px 18px -8px black;
+    transition: background-color 0.7s ease;
+}
+
+.sumibt-button:hover {
+    background: #c71227;
+    background: radial-gradient(circle, rgba(199, 18, 39, 1) 0%, rgb(190, 2, 24) 100%);
+    transition: 0.3s;
+}
+
+.list-container {
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    gap: 40px;
+    flex-direction: column;
+}
+
+.title-tex {
+    font-size: 19px;
+    color: rgb(79, 79, 79);
+
+}
+
+.category-tex {
+    font-size: 18px;
+    color: rgb(79, 79, 79);
+}
+
+.date-tex {
+    font-size: 15px;
+    color: rgb(79, 79, 79);
+}
+
+.action-section {
+    display: flex;
+    gap: 15px;
+}
+
+.edit-icon {
+    width: 25px;
+    height: 25px;
+    padding: 4px;
+    border-radius: 10px;
+}
+
+.delete-icon {
+    width: 25px;
+    height: 25px;
+    padding: 4px;
+}
+
+.edit-button {
+    background-color: #007bff;
+    display: flex;
+    align-items: center;
+    border-radius: 20px;
+    padding: 4px 12px;
+    font-weight: 600;
+    font-size: 14px;
+    color: black;
+}
+
+.edit-button:hover {
+    background-color: #144c87;
+    transition: 0.3s ease;
+    color: #a4a4a4;
+}
+
+.delete-button {
+    background-color: #bd1102;
+    color: black;
+    display: flex;
+    align-items: center;
+    border-radius: 20px;
+    padding: 4px 12px;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.delete-button:hover {
+    background-color: #73160e;
+    transition: 0.3s ease;
+    color: #a4a4a4;
+}
+
+.table-box {
+    width: 100%;
+    background: #a4a4a43d;
+    border-radius: 18px;
+    border: solid 1px gray;
+    box-shadow: -3px -4px 5px 0px gray;
+    overflow-x: hidden;
+}
+
+.table-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px 0px 20px 20px;
+
+}
+
+.table-title {
+    font-size: 30px;
+    font-weight: 700;
+    font-family: sans-serif;
+    color: #000000;
+}
+
+.job-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.job-table td {
+    padding: 24px 20px;
+    border-bottom: 1px solid rgb(213 213 213);
+    font-size: 17.5px;
+    color: #434343;
+    vertical-align: middle;
+}
+
+.job-table tbody tr {
+    transition: 0.3s ease;
+
+}
+
+.job-table tbody tr:hover {
+    background: #c5c5c5;
+}
+
+.job-table thead {
+    background: #f3f4f6;
+}
+
+.job-table th {
+    text-align: left;
+    padding: 20px;
+    font-size: 16px;
+    font-weight: 700;
+    color: #dcdcdc;
+    background-color: #000000;
+}
+
+.list-container {
+    width: 100%;
+    padding: 35px;
+}
+
+.chart-container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background-color: #d1d1d1a6;
+    border-radius: 20px;
+    padding: 20px;
+
+}
+
+.out-container-pieChartcomponet {
+    background-color: rgb(179 179 179 / 44%);
+    min-height: auto;
+
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 3px 3px 4px 1px #878787;
+}
+
+.out-container-barcharted {
+    background-color: #d1d1d1a6;
+    min-height: auto;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 3px 3px 4px 1px #878787;
+}
+
+
+/* //////////////////////////////Laptop  */
+@media (max-width: 1024px) {
+
+
+    .amount-tracker {
+        display: flex;
+        gap: 10px;
+        padding: 18px;
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .income {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        justify-content: space-between;
+        padding: 18px;
+        width: 315px;
+    }
+
+    .expense {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        justify-content: space-between;
+        padding: 18px;
+        width: 315px;
+
+    }
+
+    .balance {
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+        justify-content: space-between;
+        padding: 15px;
+        width: 315px;
+    }
+
+    .p1 {
+        font-size: 20px;
+        font-family: sans-serif;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .p2 {
+        font-size: 20px;
+        font-family: sans-serif;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .ti {
+        font-family: sans-serif;
+        font-size: 14px;
+        font-weight: 500;
+    }
+
+    .ti1 {
+        font-family: sans-serif;
+        font-size: 14px;
+        font-weight: 500;
+    }
+
+    .icon-landmark {
+        width: 24px;
+        height: 24px;
+        background-color: #10953edf;
+        padding: 2.5px;
+        border-radius: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 0px;
+        color: #ffffffa9;
+    }
+
+    .icon-TrendingUp {
+        width: 24px;
+        height: 24px;
+        background-color: #10953edf;
+        padding: 2.5px;
+        border-radius: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 0px;
+        color: #036b18;
+    }
+
+    .icon-trendingDown {
+        width: 24px;
+        height: 24px;
+        background-color: #ff5050b4;
+        padding: 2.5px;
+        border-radius: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 0px;
+        color: hsl(0, 97%, 44%);
+    }
+
+    .indinRupee-icon {
+        width: 12px;
+        height: 12px;
+    }
+
+    .input-out-container {
+        gap: 8px;
+        align-items: start;
+        width: 100%;
+        padding: 15px;
+        margin-bottom: 25px;
+
+    }
+
+    .input-group {
+        position: relative;
+        width: 165px;
+    }
+
+    .input-box {
+        width: 100%;
+        height: 42px;
+        border: 1.5px solid #111;
+        border-radius: 20px;
+        padding: 10px;
+        font-size: 12px;
+        outline: none;
+        background: #fff;
+    }
+
+    .label {
+        position: absolute;
+        top: -8px;
+        left: 18px;
+        background: #fff;
+        padding: 0 8px;
+        font-size: 10px;
+        font-weight: 500;
+        color: #111;
+    }
+
+    .sumibt-button {
+        border-radius: 25px;
+        padding: 8px 13px;
+        font-weight: 600;
+        height: 42px;
+        width: 100px;
+        font-size: 14px;
+        box-shadow: -5px 4px 18px -8px black;
+    }
+
+    .list-container {
+        padding: 18px;
+    }
+
+
+    .table-header {
+        margin: 20px 0px 20px 20px;
+    }
+
+    .table-title {
+        font-size: 24px;
+    }
+
+    .job-table th {
+        padding: 20px 22px;
+        font-size: 18px;
+        font-weight: 600;
+    }
+
+    .job-table td {
+        font-size: 16px;
+        padding: 16px 14px;
+    }
+
+    .edit-button {
+        padding: 4px 10px;
+        display: flex;
+        justify-content: center;
+        font-size: 16.5px;
+        height: 32px;
+        gap: 4px;
+    }
+
+    .edit-icon {
+        width: 22px;
+        height: 22px;
+        padding: 2px;
+    }
+
+    .delete-button {
+        padding: 4px 10px;
+        display: flex;
+        justify-content: center;
+        font-size: 16.5px;
+        height: 32px;
+        gap: 4px;
+    }
+
+    .delete-icon {
+        width: 22px;
+        height: 22px;
+        padding: 2px;
+    }
+
+    .action-section {
+        gap: 10px;
+    }
+
+
+}
+
+/* ///////////////////////////tablet  */
+@media (max-width: 768px) {
+
+    .amount-tracker {
+        display: flex;
+        gap: 10px;
+        padding: 15px;
+        width: 100%;
+        margin-bottom: 18px;
+    }
+
+    .income {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        justify-content: space-between;
+        padding: 15px;
+        width: 240px;
+    }
+
+    .expense {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        justify-content: space-between;
+        padding: 15px;
+        width: 240px;
+
+    }
+
+    .balance {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        justify-content: space-between;
+        padding: 15px;
+        width: 240px;
+    }
+
+    .p1 {
+        font-size: 16px;
+        font-family: sans-serif;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .p2 {
+        font-size: 16px;
+        font-family: sans-serif;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .ti {
+        font-family: sans-serif;
+        font-size: 14px;
+        font-weight: 500;
+    }
+
+    .ti1 {
+        font-family: sans-serif;
+        font-size: 14px;
+        font-weight: 500;
+    }
+
+    .icon-landmark {
+        width: 22px;
+        height: 22px;
+        background-color: #10953edf;
+        padding: 2.5px;
+        border-radius: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 0px;
+        color: #ffffffa9;
+    }
+
+    .icon-TrendingUp {
+        width: 22px;
+        height: 22px;
+        background-color: #10953edf;
+        padding: 2.5px;
+        border-radius: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 0px;
+        color: #036b18;
+    }
+
+    .icon-trendingDown {
+        width: 22px;
+        height: 22px;
+        background-color: #ff5050b4;
+        padding: 2.5px;
+        border-radius: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 0px;
+        color: hsl(0, 97%, 44%);
+    }
+
+    .indinRupee-icon {
+        width: 12px;
+        height: 12px;
+    }
+
+    .input-out-container {
+        gap: 8px;
+        align-items: start;
+        width: 100%;
+        padding: 15px;
+        margin-bottom: 25px;
+
+    }
+
+    .input-group {
+        position: relative;
+        width: 134px;
+        margin-bottom: 0px;
+    }
+
+    .input-box {
+        width: 100%;
+        height: 40px;
+        border: 1px solid #111;
+        border-radius: 20px;
+        padding: 6px;
+        font-size: 10px;
+        outline: none;
+        background: #fff;
+    }
+
+    .label {
+        position: absolute;
+        top: -5px;
+        left: 16px;
+        background: #fff;
+        padding: 0 4px;
+        font-size: 8px;
+        font-weight: 500;
+        color: #111;
+    }
+
+    .sumibt-button {
+        border-radius: 25px;
+        padding: 5px;
+        margin-top: 0px;
+        font-weight: 600;
+        height: 40px;
+        width: 70px;
+        font-size: 10.5px;
+        box-shadow: -5px 4px 18px -8px black;
+    }
+
+    .list-container {
+        padding: 15px;
+    }
+
+
+
+    .table-header {
+        margin: 10px 0px 10px 10px;
+    }
+
+    .table-title {
+        font-size: 16px;
+    }
+
+    .job-table th {
+        padding: 22px;
+        font-size: 12px;
+        font-weight: 600;
+    }
+
+    .job-table td {
+        font-size: 12px;
+        padding: 14px 10px;
+    }
+
+    .edit-button {
+        padding: 4px 6px;
+        display: flex;
+        justify-content: center;
+        font-size: 10.5px;
+        height: 22px;
+        gap: 4px;
+    }
+
+    .edit-icon {
+        width: 14px;
+        height: 14px;
+        padding: 0;
+    }
+
+    .delete-button {
+        padding: 4px 6px;
+        display: flex;
+        justify-content: center;
+        font-size: 10.5px;
+        height: 22px;
+        gap: 4px;
+    }
+
+    .delete-icon {
+        width: 14px;
+        height: 14px;
+        padding: 0px;
+    }
+
+    .action-section {
+        gap: 10px;
+    }
+}
+
+
+
+/* ///////////////////////////Mobile L */
+@media (max-width: 425px) {
+    .amount-tracker {
+        display: flex;
+        gap: 14px;
+        padding: 15px;
+        flex-direction: column;
+        width: 100%;
+        margin-bottom: 18px;
+    }
+
+    .income {
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+        justify-content: space-between;
+        padding: 15px;
+        width: 350px;
+    }
+
+    .expense {
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+        justify-content: space-between;
+        padding: 15px;
+        width: 350px;
+
+    }
+
+    .balance {
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+        justify-content: space-between;
+        padding: 15px;
+        width: 350px;
+    }
+
+    .p1 {
+        font-size: 14px;
+        font-family: sans-serif;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .p2 {
+        font-size: 14px;
+        font-family: sans-serif;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .ti {
+        font-family: sans-serif;
+        font-size: 12px;
+        font-weight: 500;
+    }
+
+    .ti1 {
+        font-family: sans-serif;
+        font-size: 12px;
+        font-weight: 500;
+    }
+
+    .icon-landmark {
+        width: 20px;
+        height: 20px;
+        background-color: #10953edf;
+        padding: 2.5px;
+        border-radius: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 0px;
+        color: #ffffffa9;
+    }
+
+    .icon-TrendingUp {
+        width: 20px;
+        height: 20px;
+        background-color: #10953edf;
+        padding: 2.5px;
+        border-radius: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 0px;
+        color: #036b18;
+    }
+
+    .icon-trendingDown {
+        width: 20px;
+        height: 20px;
+        background-color: #ff5050b4;
+        padding: 2.5px;
+        border-radius: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 0px;
+        color: hsl(0, 97%, 44%);
+    }
+
+    .indinRupee-icon {
+        width: 10px;
+        height: 10px;
+    }
+
+    .input-out-container {
+        gap: 8px;
+        flex-direction: column;
+        align-items: start;
+        width: 100%;
+        padding-left: 40px;
+
+    }
+
+    .input-group {
+        position: relative;
+        width: 340px;
+        margin-bottom: 0px;
+    }
+
+    .input-box {
+        width: 100%;
+        height: 40px;
+        border: 1px solid #111;
+        border-radius: 20px;
+        padding: 6px;
+        font-size: 10px;
+        outline: none;
+        background: #fff;
+    }
+
+    .label {
+        position: absolute;
+        top: -5px;
+        left: 16px;
+        background: #fff;
+        padding: 0 4px;
+        font-size: 8px;
+        font-weight: 500;
+        color: #111;
+    }
+
+    .sumibt-button {
+        border-radius: 25px;
+        padding: 5px;
+        margin-top: 6px;
+        font-weight: 600;
+        height: 28px;
+        width: 100px;
+        font-size: 10.5px;
+        box-shadow: -5px 4px 18px -8px black;
+    }
+
+
+    .table-header {
+        margin: 10px 0px 10px 10px;
+    }
+
+    .table-title {
+        font-size: 15px;
+    }
+
+    .job-table th {
+        padding: 10px;
+        font-size: 10px;
+        font-weight: 600;
+    }
+
+    .job-table td {
+        font-size: 10px;
+        padding: 10px 8px;
+    }
+
+    .edit-button {
+        padding: 0;
+        display: flex;
+        justify-content: center;
+        font-size: 9.5px;
+        height: 16px;
+        gap: 4px;
+    }
+
+    .edit-icon {
+        width: 12px;
+        height: 12px;
+        padding: 0;
+    }
+
+    .delete-button {
+        padding: 0px 4px;
+        display: flex;
+        justify-content: center;
+        font-size: 9.5px;
+        height: 16px;
+        gap: 4px;
+    }
+
+    .delete-icon {
+        width: 12px;
+        height: 12px;
+        padding: 0;
+    }
+
+    .action-section {
+        flex-direction: column;
+        gap: 5px;
+    }
+}
+
+/* ////////////////////////Mobile M */
+@media (max-width: 375px) {
+    .amount-tracker {
+        display: flex;
+        gap: 10px;
+        padding: 15px;
+        flex-direction: column;
+        width: 100%;
+        margin-bottom: 16px;
+    }
+
+    .income {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        justify-content: space-between;
+        padding: 10px;
+        width: 320px;
+    }
+
+    .expense {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        justify-content: space-between;
+        padding: 10px;
+        border-radius: 18px;
+        width: 320px;
+
+    }
+
+    .balance {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        padding: 10px;
+        justify-content: space-between;
+        width: 320px;
+    }
+
+    .p1 {
+        font-size: 14px;
+        font-family: sans-serif;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .p2 {
+        font-size: 14px;
+        font-family: sans-serif;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .ti {
+        font-family: sans-serif;
+        font-size: 12px;
+        font-weight: 500;
+    }
+
+    .ti1 {
+        font-family: sans-serif;
+        font-size: 12px;
+        font-weight: 500;
+    }
+
+    .icon-landmark {
+        width: 20px;
+        height: 20px;
+        background-color: #10953edf;
+        padding: 2.5px;
+        border-radius: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 0px;
+        color: #ffffffa9;
+    }
+
+    .icon-TrendingUp {
+        width: 20px;
+        height: 20px;
+        background-color: #10953edf;
+        padding: 2.5px;
+        border-radius: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 0px;
+        color: #036b18;
+    }
+
+    .icon-trendingDown {
+        width: 20px;
+        height: 20px;
+        background-color: #ff5050b4;
+        padding: 2.5px;
+        border-radius: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 0px;
+        color: hsl(0, 97%, 44%);
+    }
+
+    .indinRupee-icon {
+        width: 10px;
+        height: 10px;
+    }
+
+    .input-out-container {
+        gap: 6px;
+        flex-direction: column;
+        align-items: start;
+        width: 100%;
+        padding-left: 30px;
+    }
+
+    .input-group {
+        position: relative;
+        width: 325px;
+        margin-bottom: 0px;
+    }
+
+    .input-box {
+        width: 100%;
+        height: 36px;
+        border: 1px solid #111;
+        border-radius: 20px;
+        padding: 6px;
+        font-size: 8.5px;
+        outline: none;
+        background: #fff;
+    }
+
+    .label {
+        position: absolute;
+        top: -3px;
+        left: 14px;
+        background: #fff;
+        padding: 0 4px;
+        font-size: 6px;
+        font-weight: 500;
+        color: #111;
+    }
+
+    .sumibt-button {
+        border-radius: 25px;
+        padding: 5px;
+        margin-top: 6px;
+        font-weight: 600;
+        height: 24px;
+        width: 90px;
+        font-size: 8.5px;
+        box-shadow: -5px 4px 18px -8px black;
+    }
+
+
+    .table-header {
+        margin: 10px 0px 10px 10px;
+    }
+
+    .table-title {
+        font-size: 14px;
+    }
+
+    .job-table th {
+        padding: 10px;
+        font-size: 9.5px;
+        font-weight: 600;
+    }
+
+    .job-table td {
+        font-size: 10px;
+        padding: 10px 8px;
+    }
+
+    .edit-button {
+        padding: 0;
+        display: flex;
+        justify-content: center;
+        font-size: 9.5px;
+        height: 16px;
+        gap: 4px;
+    }
+
+    .edit-icon {
+        width: 12px;
+        height: 12px;
+        padding: 0;
+    }
+
+    .delete-button {
+        padding: 0px 4px;
+        display: flex;
+        justify-content: center;
+        font-size: 9.5px;
+        height: 16px;
+        gap: 4px;
+    }
+
+    .delete-icon {
+        width: 12px;
+        height: 12px;
+        padding: 0;
+    }
+
+    .action-section {
+        flex-direction: column;
+        gap: 4px;
+    }
+
+
+
+}
+
+
+/* /////////////////////////Mobile S */
+@media (max-width: 320px) {
+    .amount-tracker {
+        display: flex;
+        gap: 8px;
+        padding: 15px;
+        flex-direction: column;
+        width: 100%;
+        margin-bottom: 16px;
+    }
+
+    .income {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        justify-content: space-between;
+        padding: 10px;
+        width: 280px;
+    }
+
+    .expense {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        justify-content: space-between;
+        padding: 10px;
+        border-radius: 18px;
+        width: 280px;
+
+    }
+
+    .balance {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        padding: 10px;
+        justify-content: space-between;
+        width: 280px;
+
+    }
+
+    .p1 {
+        font-size: 12px;
+        font-family: sans-serif;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .p2 {
+        font-size: 12px;
+        font-family: sans-serif;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .ti {
+        font-family: sans-serif;
+        font-size: 11px;
+        font-weight: 500;
+    }
+
+    .ti1 {
+        font-family: sans-serif;
+        font-size: 11px;
+        font-weight: 500;
+    }
+
+    .icon-landmark {
+        width: 18px;
+        height: 18px;
+        background-color: #10953edf;
+        padding: 2.5px;
+        border-radius: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 0px;
+        color: #ffffffa9;
+    }
+
+    .icon-TrendingUp {
+        width: 18px;
+        height: 18px;
+        background-color: #10953edf;
+        padding: 2.5px;
+        border-radius: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 0px;
+        color: #036b18;
+    }
+
+    .icon-trendingDown {
+        width: 18px;
+        height: 18px;
+        background-color: #ff5050b4;
+        padding: 2.5px;
+        border-radius: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 0px;
+        color: hsl(0, 97%, 44%);
+    }
+
+    .indinRupee-icon {
+        width: 10px;
+        height: 10px;
+    }
+
+    .input-out-container {
+        gap: 4px;
+        flex-direction: column;
+        align-items: start;
+        width: 100%;
+        padding-left: 20px;
+
+    }
+
+    .input-group {
+        position: relative;
+        width: 275px;
+        margin-bottom: 0px;
+    }
+
+    .input-box {
+        width: 100%;
+        height: 24px;
+        border: 1px solid #111;
+        border-radius: 20px;
+        padding: 5px;
+        font-size: 6.5px;
+        outline: none;
+        background: #fff;
+    }
+
+    .label {
+        position: absolute;
+        top: 1px;
+        left: 12px;
+        background: #fff;
+        padding: 0 4px;
+        font-size: 6px;
+        font-weight: 500;
+        color: #111;
+    }
+
+    .sumibt-button {
+        border-radius: 25px;
+        padding: 5px;
+        margin-top: 6px;
+        font-weight: 600;
+        height: 22px;
+        width: 85px;
+        font-size: 6.5px;
+        box-shadow: -5px 4px 18px -8px black;
+    }
+
+
+    .table-header {
+        margin: 10px 0px 10px 10px;
+    }
+
+    .table-title {
+        font-size: 14px;
+    }
+
+    .job-table th {
+        padding: 10px;
+        font-size: 8px;
+        font-weight: 600;
+    }
+
+    .job-table td {
+        font-size: 8px;
+        padding: 10px 5px;
+    }
+
+    .edit-button {
+        padding: 4px 6px;
+        font-size: 8px;
+        height: 16px;
+        gap: 4px;
+    }
+
+    .edit-icon {
+        width: 10px;
+        height: 10px;
+        padding: 0;
+    }
+
+    .delete-button {
+        padding: 4px 6px;
+        font-size: 8px;
+        height: 16px;
+        gap: 4px;
+    }
+
+    .delete-icon {
+        width: 10px;
+        height: 10px;
+        padding: 0;
+    }
+
+    .action-section {
+        flex-direction: column;
+        gap: 4px;
+    }
+
+
+
+
+}
